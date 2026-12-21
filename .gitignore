@@ -1,0 +1,29 @@
+# Local build outputs
+/build/
+/DerivedData/
+*.o
+*.dylib
+*.ipa
+*.dSYM/
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.xcuserstate
+xcuserdata/
+__pycache__/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal test artifacts and signing material
+*.log
+*Diagnostics*.json
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+.env
+.env.*

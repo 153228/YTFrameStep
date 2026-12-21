@@ -1,0 +1,1356 @@
+{
+  "buttons": [
+    {
+      "button": "帧率",
+      "choices": {},
+      "id": "0ed93f02-5a5a-44a1-85bb-cde94c1826cd",
+      "page": "main",
+      "pointSize": 17,
+      "status": "unselected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        ""
+      ],
+      "weight": "regular"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "持续显示",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "sun.min",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "sun.max.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "65d286c0-6041-45b1-8e2d-435328a0a454",
+      "page": "main",
+      "pointSize": 17,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#FFD60A"
+          ],
+          "mode": "multicolor"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "sun.min",
+        "sun.max.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "进入小面板",
+      "choices": {},
+      "id": "6aeeb3e1-7621-4cc2-8304-fa1b3b347462",
+      "page": "main",
+      "pointSize": 17,
+      "status": "unselected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "rectangle.ratio.16.to.9"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "关闭",
+      "choices": {},
+      "id": "4ab21038-c008-4ec5-a611-256886db9538",
+      "page": "main",
+      "pointSize": 17,
+      "status": "none",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "xmark.circle.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "后退",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "custom.triangleRelay",
+          "from": "backward.fill",
+          "relay": {
+            "buttonHeightPt": 36,
+            "buttonWidthPt": 36,
+            "directionSign": -1,
+            "drawingWidthPt": 34.666666666666664,
+            "durationSeconds": 0.24,
+            "extensionSlots": 0,
+            "pointSize": 20,
+            "slotWidthPt": 17.333333333333332,
+            "trackOrder": [
+              "exit",
+              "middle",
+              "entry"
+            ],
+            "tracks": [
+              {
+                "endAlpha": 0,
+                "endScale": 0,
+                "endSlot": 1,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": 0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": 0.5,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": -0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": -0.5,
+                "startAlpha": 0,
+                "startScale": 0,
+                "startSlot": -1
+              }
+            ],
+            "weight": "regular"
+          },
+          "scope": "default",
+          "speed": 1,
+          "to": "backward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "6e1fa31b-092b-476b-bae8-d3abe045165d",
+      "page": "main",
+      "pointSize": 16,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "backward.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "alternateWeight": "regular",
+      "button": "播放／暂停",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "play.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "pause.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "6eba680c-3d4e-45ec-bd42-15aa368ec6dc",
+      "page": "main",
+      "pointSize": 22,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "play.fill",
+        "pause.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "前进",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "custom.triangleRelay",
+          "from": "forward.fill",
+          "relay": {
+            "buttonHeightPt": 36,
+            "buttonWidthPt": 36,
+            "directionSign": 1,
+            "drawingWidthPt": 34.666666666666664,
+            "durationSeconds": 0.24,
+            "extensionSlots": 0,
+            "pointSize": 20,
+            "slotWidthPt": 17.333333333333332,
+            "trackOrder": [
+              "exit",
+              "middle",
+              "entry"
+            ],
+            "tracks": [
+              {
+                "endAlpha": 0,
+                "endScale": 0,
+                "endSlot": 1,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": 0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": 0.5,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": -0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": -0.5,
+                "startAlpha": 0,
+                "startScale": 0,
+                "startSlot": -1
+              }
+            ],
+            "weight": "regular"
+          },
+          "scope": "default",
+          "speed": 1,
+          "to": "forward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "9dadb3c9-d741-4a16-b423-ad3aace58c18",
+      "page": "main",
+      "pointSize": 16,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "forward.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "跳始",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "bounce.down",
+          "from": "arrowshape.turn.up.backward.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "arrowshape.turn.up.backward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "a51a00ab-f187-4267-825f-64fa85df0cf2",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "arrowshape.turn.up.backward.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "alternateWeight": "regular",
+      "button": "原点",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "mappin",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "mappin.and.ellipse",
+          "trigger": "tapAccepted"
+        },
+        "reverse": {
+          "direction": "reverse",
+          "effect": "replace.magic",
+          "from": "mappin.and.ellipse",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "mappin",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "03110bb3-a6ec-423a-b1c8-c9a6171748cc",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        }
+      },
+      "symbols": [
+        "mappin",
+        "mappin.and.ellipse"
+      ],
+      "weight": "regular"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "标记",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "bookmark",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "bookmark.fill",
+          "trigger": "stateChange"
+        },
+        "markSaved": {
+          "effect": "replace.magic",
+          "scope": "default",
+          "speed": 1.4,
+          "trigger": "tapAccepted"
+        },
+        "markStart": {
+          "effect": "replace.magic",
+          "scope": "default",
+          "speed": 1.4,
+          "trigger": "tapAccepted"
+        },
+        "markEnd": {
+          "effect": "replace.magic",
+          "scope": "default",
+          "speed": 1.4,
+          "trigger": "tapAccepted"
+        },
+        "markWait": {
+          "effect": "pulse",
+          "scope": "default",
+          "speed": 1,
+          "repeat": true
+        }
+      },
+      "id": "b573f468-0b70-4292-a088-cf7efcff85c2",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "mode": "multicolor",
+          "colors": [
+            "#FFD60A"
+          ]
+        },
+        "normal": {
+          "mode": "monochrome",
+          "colors": [
+            "#FFD60A"
+          ]
+        }
+      },
+      "symbols": [
+        "bookmark",
+        "exclamationmark.circle.fill",
+        "checkmark.circle.fill",
+        "bookmark.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "播放片段",
+      "choices": {
+        "reverse": {
+          "direction": "reverse",
+          "effect": "replace.magic",
+          "from": "arrow.counterclockwise",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "play.rectangle.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "365bb1c2-bd25-4f17-8bc3-ed7ff3bf5218",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "play.rectangle.fill",
+        "arrow.counterclockwise"
+      ],
+      "weight": "regular"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "循环片段",
+      "choices": {},
+      "id": "663821e2-cc95-4787-8139-b149637f628d",
+      "page": "main",
+      "pointSize": 20,
+      "status": "unselected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "repeat",
+        "stop.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "regular",
+      "button": "保存片段",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "rectangle.fill.badge.plus",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "rectangle.fill.badge.checkmark",
+          "trigger": "operationCompleted"
+        },
+        "reverse": {
+          "direction": "reverse",
+          "effect": "replace.magic",
+          "from": "photo.badge.checkmark.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "photo.badge.plus.fill",
+          "trigger": "operationCompleted"
+        }
+      },
+      "id": "2d19dadb-6d2f-4b79-ae3e-d8730df54a07",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        }
+      },
+      "symbols": [
+        "rectangle.fill.badge.plus",
+        "rectangle.fill.badge.checkmark"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "清标签",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "bounce.down",
+          "from": "trash.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "trash.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "d3a9e727-887f-4b13-8832-21058992903e",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        }
+      },
+      "symbols": [
+        "trash.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "导出日志",
+      "choices": {},
+      "id": "77232b5c-cd5b-4142-9156-406055406341",
+      "page": "main",
+      "pointSize": 20,
+      "status": "unselected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "square.and.arrow.up"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "列表入口",
+      "choices": {},
+      "id": "7aa75698-115d-494c-988a-471dadb5253e",
+      "page": "main",
+      "pointSize": 17,
+      "status": "none",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "inset.filled.tophalf.bottomhalf.rectangle"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "更新片段端点",
+      "choices": {
+        "forward": {
+          "effect": "bounce.down",
+          "scope": "default",
+          "speed": 1.4,
+          "trigger": "tapAccepted"
+        },
+        "completed": {
+          "effect": "replace.magic",
+          "scope": "default",
+          "speed": 1.4,
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "clipUpdateEndpoints",
+      "page": "main",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        }
+      },
+      "symbols": [
+        "viewfinder"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "展开／收起主面板",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.offUp",
+          "from": "chevron.compact.up",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "chevron.compact.down",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "mainFold",
+      "page": "main",
+      "pointSize": 22,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "chevron.compact.up",
+        "chevron.compact.down"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "regular",
+      "button": "原点",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "mappin",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "mappin.and.ellipse",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "852f3021-835a-459f-9093-d21a680dfe16",
+      "page": "compact",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "multicolor"
+        }
+      },
+      "symbols": [
+        "mappin",
+        "mappin.and.ellipse"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "跳始",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "bounce.down",
+          "from": "arrowshape.turn.up.backward.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "arrowshape.turn.up.backward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "37c361f0-ffe9-44d7-9e99-a37edec7cee3",
+      "page": "compact",
+      "pointSize": 20,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "arrowshape.turn.up.backward.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "返回主面板",
+      "choices": {},
+      "id": "ca95d691-5651-4b29-83dc-79783d3f05c4",
+      "page": "compact",
+      "pointSize": 20,
+      "status": "unselected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "square"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "关闭",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "none",
+          "from": "xmark.circle.fill",
+          "scope": "default",
+          "speed": 1,
+          "to": "xmark.circle.fill",
+          "trigger": "none"
+        }
+      },
+      "id": "a40b63b3-3ae1-4e11-a593-c6644989598f",
+      "page": "compact",
+      "pointSize": 20,
+      "status": "none",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "xmark.circle.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "后退",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "custom.triangleRelay",
+          "from": "backward.fill",
+          "relay": {
+            "buttonHeightPt": 36,
+            "buttonWidthPt": 36,
+            "directionSign": -1,
+            "drawingWidthPt": 34.666666666666664,
+            "durationSeconds": 0.24,
+            "extensionSlots": 0,
+            "pointSize": 20,
+            "slotWidthPt": 17.333333333333332,
+            "trackOrder": [
+              "exit",
+              "middle",
+              "entry"
+            ],
+            "tracks": [
+              {
+                "endAlpha": 0,
+                "endScale": 0,
+                "endSlot": 1,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": 0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": 0.5,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": -0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": -0.5,
+                "startAlpha": 0,
+                "startScale": 0,
+                "startSlot": -1
+              }
+            ],
+            "weight": "regular"
+          },
+          "scope": "default",
+          "speed": 1,
+          "to": "backward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "4188f68d-47b0-4851-be2e-b3923dda3725",
+      "page": "compact",
+      "pointSize": 16,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "backward.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "alternateWeight": "regular",
+      "button": "播放／暂停",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "play.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "pause.fill",
+          "trigger": "stateChange"
+        }
+      },
+      "id": "bda4a5fd-5691-4f6f-8dd4-18414e393d32",
+      "page": "compact",
+      "pointSize": 22,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "play.fill",
+        "pause.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "前进",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "custom.triangleRelay",
+          "from": "forward.fill",
+          "relay": {
+            "buttonHeightPt": 36,
+            "buttonWidthPt": 36,
+            "directionSign": 1,
+            "drawingWidthPt": 34.666666666666664,
+            "durationSeconds": 0.24,
+            "extensionSlots": 0,
+            "pointSize": 20,
+            "slotWidthPt": 17.333333333333332,
+            "trackOrder": [
+              "exit",
+              "middle",
+              "entry"
+            ],
+            "tracks": [
+              {
+                "endAlpha": 0,
+                "endScale": 0,
+                "endSlot": 1,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": 0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": 0.5,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": -0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": -0.5,
+                "startAlpha": 0,
+                "startScale": 0,
+                "startSlot": -1
+              }
+            ],
+            "weight": "regular"
+          },
+          "scope": "default",
+          "speed": 1,
+          "to": "forward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "c9363700-787e-4ec0-8146-a20abf7d00f9",
+      "page": "compact",
+      "pointSize": 16,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "forward.fill"
+      ],
+      "weight": "regular"
+    },
+    {
+      "button": "后退",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "custom.triangleRelay",
+          "from": "backward.fill",
+          "relay": {
+            "buttonHeightPt": 28,
+            "buttonWidthPt": 28,
+            "directionSign": -1,
+            "drawingWidthPt": 24.666666666666668,
+            "durationSeconds": 0.24,
+            "extensionSlots": 0,
+            "pointSize": 14,
+            "slotWidthPt": 12.333333333333334,
+            "trackOrder": [
+              "exit",
+              "middle",
+              "entry"
+            ],
+            "tracks": [
+              {
+                "endAlpha": 0,
+                "endScale": 0,
+                "endSlot": 1,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": 0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": 0.5,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": -0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": -0.5,
+                "startAlpha": 0,
+                "startScale": 0,
+                "startSlot": -1
+              }
+            ],
+            "weight": "regular"
+          },
+          "scope": "default",
+          "speed": 1,
+          "to": "backward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "c6f0e56b-9696-48cb-beda-94a8442c9a77",
+      "page": "clips",
+      "pointSize": 14,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "backward.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "播放／暂停",
+      "choices": {
+        "reverse": {
+          "direction": "reverse",
+          "effect": "replace.magic",
+          "from": "pause.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "play.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "403a1a7f-f4c5-46b2-8481-ee134cde2d80",
+      "page": "clips",
+      "pointSize": 16,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "play.fill",
+        "pause.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "前进",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "custom.triangleRelay",
+          "from": "forward.fill",
+          "relay": {
+            "buttonHeightPt": 28,
+            "buttonWidthPt": 28,
+            "directionSign": 1,
+            "drawingWidthPt": 24.666666666666668,
+            "durationSeconds": 0.24,
+            "extensionSlots": 0,
+            "pointSize": 14,
+            "slotWidthPt": 12.333333333333334,
+            "trackOrder": [
+              "exit",
+              "middle",
+              "entry"
+            ],
+            "tracks": [
+              {
+                "endAlpha": 0,
+                "endScale": 0,
+                "endSlot": 1,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": 0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": 0.5,
+                "startAlpha": 1,
+                "startScale": 1,
+                "startSlot": -0.5
+              },
+              {
+                "endAlpha": 1,
+                "endScale": 1,
+                "endSlot": -0.5,
+                "startAlpha": 0,
+                "startScale": 0,
+                "startSlot": -1
+              }
+            ],
+            "weight": "regular"
+          },
+          "scope": "default",
+          "speed": 1,
+          "to": "forward.fill",
+          "trigger": "tapAccepted"
+        }
+      },
+      "id": "b1f27131-2c2d-4bc0-81e8-56d17b61eff3",
+      "page": "clips",
+      "pointSize": 14,
+      "status": "selected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "forward.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "播放片段",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "play.rectangle.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "arrow.counterclockwise",
+          "trigger": "stateChange"
+        },
+        "reverse": {
+          "direction": "reverse",
+          "effect": "replace.magic",
+          "from": "arrow.counterclockwise",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "play.rectangle.fill",
+          "trigger": "stateChange"
+        }
+      },
+      "id": "b295fe94-9254-4a98-9279-f6accc7c3c1a",
+      "page": "clips",
+      "pointSize": 15,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "play.rectangle.fill",
+        "arrow.counterclockwise"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "循环",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "repeat",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "stop.fill",
+          "trigger": "stateChange"
+        },
+        "reverse": {
+          "direction": "reverse",
+          "effect": "replace.magic",
+          "from": "stop.fill",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "repeat",
+          "trigger": "stateChange"
+        }
+      },
+      "id": "9a32c612-23b9-4c29-b920-cbb49a130377",
+      "page": "clips",
+      "pointSize": 15,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "repeat",
+        "stop.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "主面板",
+      "choices": {},
+      "id": "e0179870-9086-49dc-9469-dbcfc5361f6b",
+      "page": "clips",
+      "pointSize": 17,
+      "status": "unselected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "square"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "关闭",
+      "choices": {},
+      "id": "2b2a0b23-f367-45da-8606-131dcdffd3b3",
+      "page": "clips",
+      "pointSize": 17,
+      "status": "none",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "xmark.circle.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "alternateWeight": "medium",
+      "button": "搜索片段",
+      "choices": {
+        "forward": {
+          "direction": "forward",
+          "effect": "replace.magic",
+          "from": "magnifyingglass",
+          "scope": "default",
+          "speed": 1.4,
+          "to": "chevron.backward.circle.fill",
+          "trigger": "stateChange"
+        }
+      },
+      "id": "7765f2e7-08b9-4c7f-b90f-b954a702ade9",
+      "page": "clips",
+      "pointSize": 17,
+      "status": "selected",
+      "symbolColors": {
+        "active": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        },
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "magnifyingglass",
+        "chevron.backward.circle.fill"
+      ],
+      "weight": "medium"
+    },
+    {
+      "button": "小面板",
+      "choices": {},
+      "id": "clips-compact-entry",
+      "page": "clips",
+      "pointSize": 17,
+      "status": "unselected",
+      "symbolColors": {
+        "normal": {
+          "colors": [
+            "#ffffff"
+          ],
+          "mode": "monochrome"
+        }
+      },
+      "symbols": [
+        "rectangle.ratio.16.to.9"
+      ],
+      "weight": "medium"
+    }
+  ],
+  "iOS": "27.2.1",
+  "schema": "ytpanel-symbol-effects",
+  "version": 2
+}
